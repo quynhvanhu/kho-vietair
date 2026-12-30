@@ -8,12 +8,12 @@
 <meta name="author" content="Lucia VA Tech">
 <title>Kho linh kiện VietAir</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d5c96'/%3E%3Cpath d='M7 12l9-5 9 5v9l-9 5-9-5z' fill='none' stroke='%23ff9ebc' stroke-width='2.5'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
 <header>
   <div class="top"><div class="logo"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5 12 12l9-4.5M12 12v9"/></svg></div><div class="ten"><h1>Kho linh kiện VietAir</h1><div class="luc" id="luc">Đăng nhập để sử dụng</div></div><div class="nutdau" id="nutDau" hidden><button id="taiLai" type="button">Tải lại</button> <button id="ra" type="button">Đăng xuất</button></div></div>
-  <nav role="tablist" id="nav" hidden><button role="tab" id="tTon" aria-selected="true">Tra tồn</button><button role="tab" id="tXuat" aria-selected="false">Xuất kho</button><button role="tab" id="tNhap" aria-selected="false">Nhập kho</button><button role="tab" id="tPhieu" aria-selected="false">Sửa phiếu</button><button role="tab" id="tBao" aria-selected="false">Báo cáo tồn</button><button role="tab" id="tNap" aria-selected="false">Nạp Excel</button></nav>
+  <nav role="tablist" id="nav" hidden><button role="tab" id="tTon" aria-selected="true">Tra tồn</button><button role="tab" id="tBao" aria-selected="false">Báo cáo tồn</button><button role="tab" id="tXuat" aria-selected="false">Xuất kho</button><button role="tab" id="tNhap" aria-selected="false">Nhập kho</button><button role="tab" id="tPhieu" aria-selected="false">Sửa phiếu</button><button role="tab" id="tDm" aria-selected="false">Danh mục</button><button role="tab" id="tNap" aria-selected="false">Nạp Excel</button></nav>
 </header>
 <main>
   <div id="tb" role="status"></div>
@@ -65,6 +65,8 @@
     <button class="nut" id="kNap" type="button">Kiểm tra</button> <button class="nut phu" id="gNap" type="button" hidden>Nạp vào kho</button></div>
     <div id="kqNap" style="margin-top:14px"></div></section>
 
+  <section id="mDm" hidden><div class="seg" id="dmSeg"></div><div id="dmBox"></div></section>
+
   <section id="mBao" hidden>
     <div class="card pad xuat"><div><h3>Xuất tồn kho ra Excel</h3><div class="phu">Lấy số liệu mới nhất lúc bấm. File có tổng quan, tồn theo mã và tồn theo từng đợt nhập kèm giá.</div></div>
       <div class="nhom"><button class="nut" id="xTon" type="button">📥 Tồn kho hiện tại</button><button class="nut phu" id="xHet" type="button">📥 Gồm cả mã đã hết</button></div></div>
@@ -77,8 +79,9 @@
     <div class="card ds" id="pDs" style="margin-top:14px"><div class="trong">Bấm Tìm phiếu để xem 40 phiếu mới nhất.</div></div></div>
     <div id="pSua" hidden></div></section>
 </main>
-<script src="baocao.js?v=5"></script>
-<script src="app.js?v=5"></script>
+<script src="baocao.js?v=6"></script>
+<script src="danhmuc.js?v=6"></script>
+<script src="app.js?v=6"></script>
 </body>
 </html>
 
