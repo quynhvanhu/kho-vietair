@@ -47,6 +47,7 @@ form{padding:22px;display:grid;gap:16px}
 .hai{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .ba{grid-template-columns:1fr 1fr 1fr}
 .nd{display:grid;grid-template-columns:1fr 92px 170px 34px;gap:10px;align-items:center}
+.nd.xd{grid-template-columns:230px 1fr 84px 34px}.hep.rong{max-width:920px}
 .nd0{font-size:13px;font-weight:600;color:var(--mut);margin-bottom:6px}
 .ndNhom{padding-bottom:12px}.ndNhom>.phu{margin-top:5px}.ndNhom>.phu:empty{display:none}
 .ndMoi{margin-top:8px;padding:12px;background:var(--bg);border-radius:12px}.ndMoi label{margin:0}.ndMoi input{margin-top:6px;font-weight:400;color:var(--ink)}
@@ -132,7 +133,7 @@ form>*{min-width:0}
  .nutdau button{padding:7px 10px;font-size:13px}.luc{font-size:12px}
  .loc{flex-direction:column;align-items:stretch;gap:12px;padding:14px}
  .ds>button{grid-template-columns:1fr auto;padding:11px 14px;gap:0 12px}.giaDs{display:none}.ton{grid-column:2}
- form{padding:16px}.ba{grid-template-columns:1fr 1fr}.ba>div:first-child{grid-column:1/3}.nd0{display:none}.nd{grid-template-columns:1fr 1.5fr 34px}.ndPn{grid-column:1/4}.ndNhom{border-bottom:1px solid var(--line);margin-bottom:12px}.gia{grid-template-columns:1fr}.gia div{border-right:0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:11px 16px}.gia b{font-size:17px}
+ form{padding:16px}.ba{grid-template-columns:1fr 1fr}.ba>div:first-child{grid-column:1/3}.nd0{display:none}.nd{grid-template-columns:1fr 1.5fr 34px}.ndPn{grid-column:1/4}.nd.xd{grid-template-columns:1fr 34px}.xd .ndPn,.ndDot{grid-column:1/3}.ndNhom{border-bottom:1px solid var(--line);margin-bottom:12px}.gia{grid-template-columns:1fr}.gia div{border-right:0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:11px 16px}.gia b{font-size:17px}
  th,td{padding:9px 12px}.so1{padding:13px 14px}.so1 .v{font-size:20px}.xuat .nhom,.xuat .nut{width:100%}
  .thanh{grid-template-columns:104px 1fr 84px;gap:4px 8px}
  .dm>button{grid-template-columns:1fr auto}.seg{display:flex}.seg button{flex:1;padding:7px 10px}
