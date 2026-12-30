@@ -18,7 +18,7 @@ $('fv').onsubmit=function(e){e.preventDefault();if(!$('vTen').value.trim()||!$('
 $('ra').onclick=function(){var t=THE;thoat();bao();gui('dangXuat',[t]).catch(function(){})};
 
 function tai(sau,het){$('taiLai').disabled=true;$('luc').textContent='Đang tải dữ liệu…';
-  goi('layDuLieu',[THE],function(d){D=d;TEN=d.ten;AD=d.vai==='Admin';if(d.linkFile)$('linkFile').href=d.linkFile;$('nav').hidden=!AD;$('q').placeholder=AD?'Tìm Part No, tên hàng số PO hoặc số DO':'Tìm Part No hoặc tên hàng';$('kpi').hidden=!AD;
+  goi('layDuLieu',[THE],function(d){D=d;TEN=d.ten;AD=d.vai==='Admin';if(d.linkFile)$('linkFile').href=d.linkFile;$('nav').hidden=!AD;$('q').placeholder=AD?'Tìm Part No, tên hàng, PO, DO':'Tìm Part No hoặc tên hàng';$('kpi').hidden=!AD;
     D.ma.forEach(function(m){m.k=bo(m.pn+' '+m.ten+' '+m.dot.map(function(x){return (x.po||'')+' '+(x.soDo||'')}).join(' '));m.kt=bo(m.pn+' '+m.ten)});
     D.ma.sort(function(a,b){return a.pn<b.pn?-1:1});$('luc').textContent=d.ten+' ('+d.vai+') · Số liệu lúc '+d.luc;
     if(AD){doChon('xLoai',d.loaiXuat,'Chọn loại xuất');doChon('xAdmin',d.admin,'Chọn admin');doChon('xKtv',d.ktv,'Không có');doChon('xTt',d.thanhToan,'Chưa ghi');doChon('nTt',d.tinhTrang,'Chọn tình trạng');doChon('nKho',d.kho,'Chọn kho');
